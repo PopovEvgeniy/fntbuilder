@@ -4,5 +4,5 @@ install:
 	@chmod ugo+rx /bin/fntbuilder
 	@echo Installation was successfully completed
 uninstall:
-	@rm -f /bin/fntbuilder
+	@rm /bin/fntbuilder
 	@echo Uninstallation was successfully completed
