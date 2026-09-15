@@ -18,16 +18,29 @@ void work(const char *pcx_name,const char *text_file,const char *fnt_file);
 int main(int argc, char *argv[])
 {
  show_intro();
- if (argc<4)
+ switch (argc)
  {
+  case 1:
   puts("You must give 3 command-line arguments: a graphic file, a text file, and the font file");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
- }
- else
- {
+  break;
+  case 2:
+  puts("You don't give a text file name");
+  exit(COMMAND_LINE_ARGUMENTS_ERROR);
+  break;
+  case 3:
+  puts("You don't give the font file name");
+  exit(COMMAND_LINE_ARGUMENTS_ERROR);
+  break;
+  case 4:
   puts("Creating a font file. Please wait...");
   work(argv[1],argv[2],argv[3]);
   puts("The work has been finished");
+  break;
+  default:
+  puts("You gave too many command-line arguments");
+  exit(COMMAND_LINE_ARGUMENTS_ERROR);
+  break;
  }
  return 0;
 }
@@ -35,9 +48,9 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("FNT BUILDER 2.5.1");
+ puts("FNT BUILDER 2.5.2");
  puts("Mugen font compiler by Popov Evgeniy Alekseyevich, 2008-2026 years");
- puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE");
+ puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
  putchar('\n');
 }
 
