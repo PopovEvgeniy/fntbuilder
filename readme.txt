@@ -2,7 +2,7 @@
 
                  Mugen font compiler by Popov Evgeniy Alekseyevich
 
-                              Version 2.5.2.1
+                              Version 2.5.4
 
 The program description.
 
@@ -12,17 +12,30 @@ This program takes 3 command-line arguments: a graphic file, a text file, and th
 Exit codes.
 
 0: The operation was successfully completed.
-1: Can't open the input file.
-2: Can't create the output file.
-3: Can't get the file size!
-4: Can't read data!
-5: Can't write data!
-6: Can't allocate memory.
-7: The command-line arguments are invalid!
+1: The input file name is empty.
+2: The output file name is empty.
+3: Can't open the input file.
+4: Can't create the output file.
+5: Can't close the output file correctly.
+6: Can't get the file size!
+7: Can't rewind the file!
+8: The file is too big.
+9: Can't read data!
+10: Can't write data!
+11: Can't allocate memory.
+12: The command-line arguments are invalid!
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms.
+
+The supported operating system list.
+
+This program can be built under one of the following operating systems:
+
+Unix-like system.
+Haiku.
+Microsoft Windows 2000 or higher.
 
 The source code.
 
@@ -81,3 +94,5 @@ Version history.
 2.4.9-2.5: The file processing has been improved.
 2.5.1-2.5.2: The small changes.
 2.5.2.1: The documentation has been updated.
+2.5.3: The file processing has been improved.
+2.5.4: The small changes.
